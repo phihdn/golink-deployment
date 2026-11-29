@@ -1,0 +1,2 @@
+# Real settings and secrets. Only the env.example templates are committed.
+.env
